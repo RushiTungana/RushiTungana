@@ -8,6 +8,7 @@ Hi! I'm Rushi Tungana, a B.Tech Information Technology graduate and aspiring Ful
 
 I enjoy building applications, solving programming problems, exploring new technologies and transforming ideas into practical software solutions.
 
+
 Currently, I'm learning, practicing and improving my skills in Full Stack Java development, focusing on Core Java, Object-Oriented Programming, SQL, JDBC, MySQL, Servlets, JSP and web technologies.
 public class RushiTungana {
 
