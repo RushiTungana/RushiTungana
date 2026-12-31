@@ -100,7 +100,10 @@ Key Features
 🏦 02. BANKING MANAGEMENT SYSTEM
 Core Java | JDBC | MySQL
 
-A Java-based banking application using OOP principles and relational database integration.
+A Java-based banking application using OOP principles and relational database integration.\
+
+
+
 
 Key Features
 - Account creation.
