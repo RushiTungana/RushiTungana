@@ -201,6 +201,7 @@ Cognifyz Technologies
 <div align="center"><img src="https://img.shields.io/badge/GATE_2026-QUALIFIED-success?style=for-the-badge&logo=google-scholar"/>
 <img src="https://img.shields.io/badge/HACK_THE_WEB-1st_PRIZE-gold?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SIH_2024-PARTICIPANT-blue?style=for-the-badge"/></div>- 🎯 GATE 2026 Qualified — Computer Science and Information Technology.
+
 - 🏅 All India Rank 15937 in GATE 2026.
 - 🥇 First Prize – Hack the Web, 24-hour Web Development Challenge by Unstop.
 - 👥 Led a team to develop an EdTech platform during the Hack the Web challenge.
