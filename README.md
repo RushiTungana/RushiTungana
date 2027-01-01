@@ -1,5 +1,7 @@
 <div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,40:1e40af,100:00d4ff&height=240&section=header&text=RUSHI%20TUNGANA&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=FULL%20STACK%20JAVA%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=57&descSize=17&animation=fadeIn"/><a href="https://readme-typing-svg.demolab.com"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=850&lines=Welcome+to+my+GitHub+profile!;Aspiring+Full+Stack+Java+Developer;Java+%7C+JDBC+%7C+Servlets+%7C+MySQL;Building+Real+World+Applications;Learning+%7C+Building+%7C+Innovating" /> </a>
 
+
+
 <a href="https://github.com/RushiTungana"><img src="https://img.shields.io/badge/GitHub-RushiTungana-181717?style=for-the-badge&logo=github"/></a>
 <a href="https://www.linkedin.com/in/rushi-tungana-076908317"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:rushitungana7@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/></a>
