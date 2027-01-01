@@ -206,6 +206,8 @@ Cognifyz Technologies
 - 🥇 First Prize – Hack the Web, 24-hour Web Development Challenge by Unstop.
 - 👥 Led a team to develop an EdTech platform during the Hack the Web challenge.
 - 🇮🇳 Participated in Smart India Hackathon 2024, a Government of India initiative.
+
+
 📜 CERTIFICATIONS
 Certification	Organization
 ServiceNow Certified System Administrator (CSA)	ServiceNow
