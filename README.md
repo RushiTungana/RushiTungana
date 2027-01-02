@@ -184,17 +184,9 @@ Intermediate — Mahendra Junior College, Pathapatnam
 
 SSC — Victory High School, Pathapatnam
 2020 · 85%
-📊 GitHub Analytics
+📈 GitHub Activity
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RushiTungana&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RushiTungana&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-</div><div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=RushiTungana&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-</div><div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RushiTungana&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph"/>
-</div>🏅 GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RushiTungana&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=RushiTungana&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
 </div>🐍 Contribution Snake
 <div align="center">
   <picture>
